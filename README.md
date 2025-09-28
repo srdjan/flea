@@ -1,5 +1,7 @@
 # Flea: Light Functional Programming Architecture (Flix)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Flea is a pragmatic Light Functional Programming (Light FP) library built in
 Flix. It helps you structure applications around pure domain logic, predictable
 state transitions (Elm-inspired), and explicit control of side effects via
@@ -195,6 +197,11 @@ Process:
 - Create small, focused PRs
 - Ensure `flix test` passes before requesting review
 - Document noteworthy design decisions in `docs/`
+
+## 10) License
+
+This project is licensed under the MIT License. See the LICENSE file for
+details.
 
 ---
 

@@ -3,5 +3,5 @@ name        = "flea"
 description = "Light FP architecture for Flix with Elm-inspired model–update–view and algebraic effects/handlers."
 version     = "0.1.0"
 flix        = "0.35.0"
-license     = "UNLICENSED"
+license     = "MIT"
 authors     = ["srdjan & Friends <srdjan@users.noreply.github.com>"]
