@@ -1,0 +1,1 @@
+// placeholder content for examples/search/Search.flix

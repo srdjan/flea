@@ -1,0 +1,1 @@
+// placeholder content for docs/01-architecture.md

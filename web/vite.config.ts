@@ -1,0 +1,1 @@
+// placeholder content for web/vite.config.ts

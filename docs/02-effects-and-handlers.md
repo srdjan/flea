@@ -1,0 +1,1 @@
+// placeholder content for docs/02-effects-and-handlers.md

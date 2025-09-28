@@ -1,0 +1,1 @@
+// placeholder content for docs/04-dom-handler.md
