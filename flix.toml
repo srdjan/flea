@@ -1,1 +1,7 @@
-// placeholder content for flix.toml
+[package]
+name        = "flea"
+description = "Light FP architecture for Flix with Elm-inspired model–update–view and algebraic effects/handlers."
+version     = "0.1.0"
+flix        = "0.35.0"
+license     = "UNLICENSED"
+authors     = ["srdjan & Friends <srdjan@users.noreply.github.com>"]
